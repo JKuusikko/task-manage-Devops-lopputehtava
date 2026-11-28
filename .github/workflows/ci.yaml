@@ -34,5 +34,5 @@ jobs:
           run: npm run test:frontend
 
         - name: Audit dependencies
-          run: npm audit --audit-level=high
+          run: npm audit --audit-level=moderate
 
