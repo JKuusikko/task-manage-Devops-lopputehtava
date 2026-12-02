@@ -7,7 +7,7 @@ WORKDIR /app
 COPY package.json ./
 RUN npm install
 
-# Copy source and build TypeScript -> dist
+# Copy source and run build  -> dist
 COPY . .
 RUN npm run build
 
