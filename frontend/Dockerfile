@@ -3,7 +3,7 @@ FROM node:22 AS build
 
 WORKDIR /app
 
-# Build-time variable for the API URL
+# Build variable for the API URL
 ARG VITE_API_URL
 ENV VITE_API_URL=$VITE_API_URL
 
@@ -11,7 +11,7 @@ ENV VITE_API_URL=$VITE_API_URL
 COPY package.json ./
 RUN npm install
 
-# Copy source and build static files -> dist
+# Copy source and build files -> dist
 COPY . .
 RUN npm run build
 
